@@ -26,7 +26,7 @@ This regenerates `index.html`, `portfolio.html` and `request.html` in the root. 
 - **Reviews:** the 3 testimonial cards on Home are marked PLACEHOLDER. Replace them with real reviews, used with the client's permission.
 - **Live site links:** in `src/portfolio.html`, set `href="https://..."` on each `.work-card-inner`. While it's left as `#`, the card opens a large screenshot instead.
 - **Astro Trims:** the location is unknown, so the card says "Barbershop". Add the town.
-- **30-second tour:** this is currently an animated slideshow of the portfolio screenshots. To use a real video, swap the `.reel` images for a `<video>`.
+- **30-second tour:** plays `video/promo.mp4` (portrait 9:16). Replace that file to change the video.
 - **Socials:** the footer links WhatsApp, email and phone. Add Instagram or Facebook if Monty has them.
 
 ## The form
@@ -37,7 +37,7 @@ This regenerates `index.html`, `portfolio.html` and `request.html` in the root. 
 
 ## Design tokens
 
-- Postbox red `#D7261E`, near-black `#0E0E10`, off-white `#F7F5F2`, stone `#E9E4DC`
+- Accent blue `#265FDB`, near-black `#0E0E10`, off-white `#F7F5F2`, stone `#E9E4DC`
 - Space Grotesk (display) and Inter (body)
 - Radii: 12, 16 and 24px, plus pill buttons
 

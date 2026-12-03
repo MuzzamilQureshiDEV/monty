@@ -181,7 +181,7 @@
   function confetti() {
     if (reduce) return;
     const wrap = $('.confetti');
-    const colours = ['#D7261E', '#0E0E10', '#E9E4DC', '#F59E0B', '#FFFFFF'];
+    const colours = ['#265FDB', '#0E0E10', '#E9E4DC', '#93B4F5', '#FFFFFF'];
     const frag = document.createDocumentFragment();
     for (let i = 0; i < 70; i++) {
       const p = document.createElement('i');

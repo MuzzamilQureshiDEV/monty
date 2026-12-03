@@ -63,11 +63,14 @@
   </section>
 
   <!-- 2. MARQUEE -->
+  <div class="marquee-wrap">
   <div class="marquee" role="region" aria-label="Businesses we build for">
     <div class="marquee-track">
       <span>Barbers<i>•</i> Cafés<i>•</i> Plumbers<i>•</i> Salons<i>•</i> Takeaways<i>•</i> Electricians<i>•</i> Garages<i>•</i> Shops<i>•</i></span>
       <span aria-hidden="true">Barbers<i>•</i> Cafés<i>•</i> Plumbers<i>•</i> Salons<i>•</i> Takeaways<i>•</i> Electricians<i>•</i> Garages<i>•</i> Shops<i>•</i></span>
     </div>
+  </div>
+
   </div>
 
   <!-- STATS -->
@@ -148,27 +151,24 @@
 
   <!-- 5. VIDEO -->
   <section class="section" aria-labelledby="video-title">
-    <div class="container">
-      <div class="section-head center" style="margin-inline:auto">
-        <span class="eyebrow" data-reveal style="justify-self:center">30-second tour</span>
-        <h2 id="video-title" class="h-lg" data-reveal style="--d:80ms">Your website in 30 seconds</h2>
-        <p class="lead" data-reveal style="--d:160ms;margin-inline:auto">A quick look at the kind of sites Monty builds: big clear headlines, tap-to-call buttons and everything a customer needs on one screen.</p>
+    <div class="container promo">
+      <div>
+        <span class="eyebrow" data-reveal>30-second tour</span>
+        <h2 id="video-title" class="h-lg" data-reveal style="--d:80ms;margin-top:18px">Your website in 30 seconds</h2>
+        <p class="lead" data-reveal style="--d:160ms;margin-top:18px">No website? You're losing customers to the shop down the road. Watch what Monty builds for local businesses like yours.</p>
+        <ul class="promo-list" data-stagger>
+          <li>{{i:check:18}} A big, clear headline that says what you do</li>
+          <li>{{i:check:18}} Tap-to-call and directions on every phone</li>
+          <li>{{i:check:18}} Reviews, prices and opening hours in one place</li>
+        </ul>
+        <a class="btn btn--dark btn--magnetic" href="request.html" data-reveal>Build your brief {{arrow}}</a>
       </div>
-      <div class="video-frame" data-reel data-reveal="scale">
-        <div class="reel" aria-hidden="true">
-          <img class="is-on" src="img/work2.jpg" alt="" data-caption="Aaron's Barbershop · Henley-in-Arden" width="1400" height="794" loading="lazy">
-          <img data-src="img/work5.jpg" alt="" data-caption="MJ Barberz · Birmingham">
-          <img data-src="img/work3.jpg" alt="" data-caption="Caswell &amp; Co · Stourbridge">
-          <img data-src="img/work9.jpg" alt="" data-caption="National Auto Care · Solihull">
-          <img data-src="img/work6.jpg" alt="" data-caption="Onyx Barbers · Southampton">
-          <img data-src="img/work8.jpg" alt="" data-caption="Barberia · Stratford-upon-Avon">
+      <div class="video-phone" data-reveal="scale">
+        <div class="video-frame" data-video>
+          <video src="video/promo.mp4#t=0.1" preload="metadata" playsinline width="720" height="1280" aria-label="Monty Web Designs promo video: real sites for real local businesses"></video>
+          <div class="poster"><button class="play-btn" type="button" aria-label="Play the 25-second promo video">{{i:play:32}}</button></div>
+          <span class="video-tag">{{i:play:12}} 0:25</span>
         </div>
-        <div class="poster"><button class="play-btn" type="button" aria-label="Play the 30-second tour">{{i:play:34}}</button></div>
-        <div class="reel-caption"><span data-reel-label aria-live="polite"></span><button class="reel-pause" type="button" aria-label="Pause the tour">{{i:pause:18}}</button></div>
-        <div class="reel-progress" aria-hidden="true"><i></i></div>
-      </div>
-      <div class="center" style="margin-top:32px" data-reveal>
-        <a class="btn btn--dark btn--magnetic" href="request.html">Build your brief {{arrow}}</a>
       </div>
     </div>
   </section>
@@ -192,7 +192,7 @@
           </div>
           <div class="mini-browser"><img src="img/work3.jpg" alt="Example design: Caswell &amp; Co barbershop homepage" width="1400" height="756" loading="lazy"></div>
         </article>
-        <article class="card card--red">
+        <article class="card card--accent">
           <span class="card-icon">{{i:mobile:26}}</span>
           <h3>Mobile-first build</h3>
           <p>Designed for phones first, then scaled up. Most of your customers will find you on their phone.</p>

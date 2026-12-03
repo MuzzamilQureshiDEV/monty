@@ -43,7 +43,7 @@
     el.setAttribute('aria-label', el.textContent.trim());
     el.innerHTML = words.map((w, i) => {
       const red = el.dataset.red && el.dataset.red.split(',').includes(String(i));
-      return `<span class="word" aria-hidden="true"><span style="--i:${i}"${red ? ' class="text-red"' : ''}>${w}</span></span>`;
+      return `<span class="word" aria-hidden="true"><span style="--i:${i}"${red ? ' class="text-accent"' : ''}>${w}</span></span>`;
     }).join(' ');
   });
 
@@ -171,39 +171,23 @@
     update();
   });
 
-  /* ---------- "Your website in 30 seconds" reel ---------- */
-  $$('[data-reel]').forEach((frame) => {
-    const imgs = $$('.reel img', frame);
-    const bar = $('.reel-progress i', frame);
-    const label = $('[data-reel-label]', frame);
+  /* ---------- promo video ---------- */
+  $$('[data-video]').forEach((frame) => {
+    const video = $('video', frame);
     const playBtn = $('.play-btn', frame);
-    const pauseBtn = $('.reel-pause', frame);
-    const total = 30000; const per = total / imgs.length;
-    let start = 0, elapsed = 0, raf = 0, playing = false;
-    const show = (i) => {
-      imgs.forEach((im, k) => im.classList.toggle('is-on', k === i));
-      if (label) label.textContent = imgs[i].dataset.caption || '';
-    };
-    const loop = (t) => {
-      elapsed = t - start;
-      const p = Math.min(1, elapsed / total);
-      bar.style.width = `${p * 100}%`;
-      show(Math.min(imgs.length - 1, Math.floor(elapsed / per)));
-      if (p < 1) raf = requestAnimationFrame(loop); else stop(true);
-    };
-    const play = () => {
-      imgs.forEach((im) => { if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); } });
-      playing = true; frame.classList.add('is-playing');
-      start = performance.now() - elapsed; raf = requestAnimationFrame(loop);
-      pauseBtn && pauseBtn.focus({ preventScroll: true });
-    };
-    const stop = (ended) => {
-      playing = false; cancelAnimationFrame(raf); frame.classList.remove('is-playing');
-      if (ended) { elapsed = 0; bar.style.width = '0'; }
+    playBtn.addEventListener('click', () => {
+      video.controls = true;
+      frame.classList.add('is-playing');
+      const p = video.play();
+      if (p && p.catch) p.catch(() => {});
+      video.focus({ preventScroll: true });
+    });
+    video.addEventListener('ended', () => {
+      frame.classList.remove('is-playing');
+      video.controls = false;
+      video.currentTime = 0.1;
       playBtn.focus({ preventScroll: true });
-    };
-    playBtn.addEventListener('click', play);
-    pauseBtn && pauseBtn.addEventListener('click', () => stop(false));
+    });
   });
 
   /* ---------- tilt on work cards ---------- */
