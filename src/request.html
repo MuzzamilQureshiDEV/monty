@@ -1,0 +1,233 @@
+{{head|Request a website | Monty Web Designs|Tell Monty about your business in four quick steps. You'll hear back within 24 hours with a clear, up-front price.}}
+<body>
+{{header|request}}
+
+<main id="main">
+  <section class="hero page-hero grain on-dark" aria-labelledby="page-title" style="padding-bottom:140px">
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="container">
+      <span class="eyebrow hero-fade" style="--d:80ms">Request a website</span>
+      <h1 id="page-title" class="h-xl" data-split data-red="4,5">Describe your website in 2 minutes.</h1>
+      <p class="lead hero-fade" style="--d:600ms">Four quick steps. No jargon. Monty will reply within 24 hours with a clear price.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;margin-top:-96px;position:relative;z-index:2" aria-label="Request form">
+    <div class="container request-layout">
+      <div class="form-card">
+        <form id="request-form" name="website-request" method="POST" data-netlify="true" netlify-honeypot="company_url" novalidate>
+          <input type="hidden" name="form-name" value="website-request">
+          <p class="sr-only"><label>Leave this empty: <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="form-progress" data-progress-wrap>
+            <div class="progress-head"><strong data-step-label>Step 1 of 4</strong><span data-step-name>About you</span></div>
+            <div class="progress" role="progressbar" aria-label="Form progress" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1"><i></i></div>
+            <ol class="step-dots" aria-hidden="true">
+              <li class="is-current"><b>1</b><span>About you</span></li>
+              <li><b>2</b><span>Your business</span></li>
+              <li><b>3</b><span>Your website</span></li>
+              <li><b>4</b><span>Final details</span></li>
+            </ol>
+          </div>
+
+          <!-- STEP 1 -->
+          <fieldset class="form-step is-active" data-step="1" data-name="About you">
+            <legend class="sr-only">Step 1: About you</legend>
+            <h2 tabindex="-1">Hi! Who are we talking to?</h2>
+            <p>So Monty knows who to get back to.</p>
+            <div class="field-grid field-grid--2">
+              <div class="field field--full">
+                <label for="f-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="f-name" name="name" autocomplete="name" required aria-describedby="e-name" data-error="Please tell us your name so Monty knows who to reply to.">
+                <p class="field-error" id="e-name">{{i:alert:16}}<span></span></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="f-email" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="e-email" data-error="That email doesn't look quite right. Check for a typo?">
+                <p class="field-error" id="e-email">{{i:alert:16}}<span></span></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone <span class="hint">(optional)</span></label>
+                <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-phone" data-error="Please use a UK number, e.g. 07484 886782." data-pattern="^[+0-9 ()-]{10,16}$">
+                <p class="field-error" id="e-phone">{{i:alert:16}}<span></span></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- STEP 2 -->
+          <fieldset class="form-step" data-step="2" data-name="Your business">
+            <legend class="sr-only">Step 2: Your business</legend>
+            <h2 tabindex="-1">Tell us about your business.</h2>
+            <p>This shapes the look and the words on your site.</p>
+            <div class="field-grid field-grid--2">
+              <div class="field field--full">
+                <label for="f-biz">Business name <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="f-biz" name="business_name" autocomplete="organization" required aria-describedby="e-biz" data-error="What's your business called? It goes at the top of your site." data-live="name">
+                <p class="field-error" id="e-biz">{{i:alert:16}}<span></span></p>
+              </div>
+              <div class="field">
+                <label for="f-type">Business type</label>
+                <select class="input" id="f-type" name="business_type" data-live="type">
+                  <option value="">Choose one</option>
+                  <option>Barber</option><option>Hair or beauty salon</option><option>Café or restaurant</option>
+                  <option>Takeaway</option><option>Plumber</option><option>Electrician</option><option>Builder or trades</option>
+                  <option>Garage or car services</option><option>Shop or retail</option><option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-town">Location / town</label>
+                <input class="input" id="f-town" name="location" autocomplete="address-level2" placeholder="e.g. Birmingham" data-live="town">
+              </div>
+              <div class="field field--full">
+                <label for="f-site">Current website <span class="hint">(optional)</span></label>
+                <input class="input" id="f-site" name="current_website" type="url" inputmode="url" placeholder="https://" aria-describedby="e-site" data-error="Please include the full address, starting with https://">
+                <p class="field-error" id="e-site">{{i:alert:16}}<span></span></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- STEP 3 -->
+          <fieldset class="form-step" data-step="3" data-name="Your website">
+            <legend class="sr-only">Step 3: Your website</legend>
+            <h2 tabindex="-1">What do you need?</h2>
+            <p>Not sure? Pick the closest. You can change anything on the call.</p>
+            <div class="field-grid">
+              <fieldset class="field">
+                <legend>Package</legend>
+                <div class="option-cards">
+                  <div class="option-card"><input type="radio" name="package" id="p-starter" value="Starter"><label for="p-starter"><b>Starter</b><em>£200</em><span>+ £50/yr hosting</span></label></div>
+                  <div class="option-card"><input type="radio" name="package" id="p-business" value="Business" checked><label for="p-business"><b>Business</b><em>£300</em><span>+ £100/yr · Recommended</span></label></div>
+                  <div class="option-card"><input type="radio" name="package" id="p-custom" value="Custom"><label for="p-custom"><b>Custom</b><em>Quote</em><span>After a call</span></label></div>
+                </div>
+              </fieldset>
+              <fieldset class="field">
+                <legend>Main colour</legend>
+                <div class="swatches">
+                  <div class="swatch"><input type="radio" name="colour" id="c-red" value="Postbox red" data-hex="#D7261E" checked><label for="c-red"><i style="--c:#D7261E"></i>Postbox red</label></div>
+                  <div class="swatch"><input type="radio" name="colour" id="c-navy" value="Navy" data-hex="#1E3A5F"><label for="c-navy"><i style="--c:#1E3A5F"></i>Navy</label></div>
+                  <div class="swatch"><input type="radio" name="colour" id="c-green" value="Racing green" data-hex="#1F5135"><label for="c-green"><i style="--c:#1F5135"></i>Racing green</label></div>
+                  <div class="swatch"><input type="radio" name="colour" id="c-gold" value="Mustard gold" data-hex="#B8860B"><label for="c-gold"><i style="--c:#B8860B"></i>Mustard gold</label></div>
+                  <div class="swatch"><input type="radio" name="colour" id="c-plum" value="Plum" data-hex="#5B2A5E"><label for="c-plum"><i style="--c:#5B2A5E"></i>Plum</label></div>
+                  <div class="swatch"><input type="radio" name="colour" id="c-black" value="Charcoal" data-hex="#26262B"><label for="c-black"><i style="--c:#26262B"></i>Charcoal</label></div>
+                </div>
+              </fieldset>
+              <fieldset class="field">
+                <legend>Pages needed</legend>
+                <div class="check-chips">
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-home" value="Home" checked><label for="pg-home">{{i:check}}Home</label></div>
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-about" value="About"><label for="pg-about">{{i:check}}About</label></div>
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-services" value="Services"><label for="pg-services">{{i:check}}Services</label></div>
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-gallery" value="Gallery"><label for="pg-gallery">{{i:check}}Gallery</label></div>
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-contact" value="Contact" checked><label for="pg-contact">{{i:check}}Contact</label></div>
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-booking" value="Booking"><label for="pg-booking">{{i:check}}Booking</label></div>
+                  <div class="check-chip"><input type="checkbox" name="pages" id="pg-shop" value="Shop"><label for="pg-shop">{{i:check}}Shop</label></div>
+                </div>
+              </fieldset>
+              <fieldset class="field">
+                <legend>Do you have a logo or photos?</legend>
+                <div class="check-chips">
+                  <div class="check-chip"><input type="radio" name="assets" id="a-yes" value="Yes"><label for="a-yes">{{i:check}}Yes</label></div>
+                  <div class="check-chip"><input type="radio" name="assets" id="a-no" value="No"><label for="a-no">{{i:check}}No</label></div>
+                  <div class="check-chip"><input type="radio" name="assets" id="a-help" value="Need help"><label for="a-help">{{i:check}}Need help</label></div>
+                </div>
+              </fieldset>
+            </div>
+          </fieldset>
+
+          <!-- STEP 4 -->
+          <fieldset class="form-step" data-step="4" data-name="Final details">
+            <legend class="sr-only">Step 4: Final details</legend>
+            <h2 tabindex="-1">Last bit, nearly there.</h2>
+            <p>All optional, but it helps Monty give you an accurate price.</p>
+            <div class="field-grid field-grid--2">
+              <div class="field">
+                <label for="f-date">Ideal launch date</label>
+                <input class="input" id="f-date" name="launch_date" type="date">
+              </div>
+              <div class="field">
+                <label for="f-budget">Budget range</label>
+                <select class="input" id="f-budget" name="budget">
+                  <option value="">Choose one</option>
+                  <option>Up to £200</option><option>£200–£300</option><option>£300–£500</option><option>£500+</option><option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="f-notes">Notes / anything else</label>
+                <textarea class="input" id="f-notes" name="notes" placeholder="e.g. I want people to be able to book online, and show my prices."></textarea>
+              </div>
+              <div class="field field--full">
+                <label for="f-heard">How did you hear about us?</label>
+                <select class="input" id="f-heard" name="heard_from">
+                  <option value="">Choose one</option>
+                  <option>Google</option><option>Instagram or Facebook</option><option>Recommended by a friend</option><option>Saw a site Monty built</option><option>Other</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-nav" data-form-nav>
+            <button class="btn btn--ghost" type="button" data-back hidden>{{i:left:18}} Back</button>
+            <span></span>
+            <button class="btn btn--primary btn--magnetic" type="button" data-next>Next {{arrow}}</button>
+            <button class="btn btn--primary btn--magnetic" type="submit" data-submit hidden><span class="btn-spinner" aria-hidden="true"></span><span data-submit-label>Send to Monty</span> {{arrow}}</button>
+          </div>
+          <p class="sr-only" aria-live="assertive" data-announce></p>
+        </form>
+
+        <div class="success" data-success tabindex="-1" aria-live="polite">
+          <div class="success-check"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg></div>
+          <h2>Thanks! Monty will be in touch within 24 hours.</h2>
+          <p data-success-msg>Your brief has been sent. Keep an eye on your inbox, and check your junk folder just in case.</p>
+          <div class="success-actions">
+            <button class="btn btn--dark" type="button" data-copy>{{i:copy:18}} Copy brief</button>
+            <a class="btn btn--ghost" href="portfolio.html">See our work</a>
+          </div>
+        </div>
+        <div class="confetti" aria-hidden="true"></div>
+      </div>
+
+      <aside class="side-stack" aria-label="Your site preview and contact details">
+        <div class="preview-card" data-preview-card>
+          <div class="preview-top">
+            <div><strong>Your site preview</strong><br>Updates as you type</div>
+            <div class="ring" data-ring role="img" aria-label="0% complete"><span data-pct>0%</span></div>
+          </div>
+          <div class="pv-screen" aria-hidden="true">
+            <div class="mock-bar"><i></i><i></i><i></i><b data-pv-url>yourbusiness.co.uk</b></div>
+            <div class="pv-hero">
+              <small data-pv-type>Your business type</small>
+              <strong data-pv-name>Your business name</strong>
+              <p data-pv-town>Clear headline for your customers</p>
+              <div class="pv-btns"><span>Call now</span><span>Get directions</span></div>
+            </div>
+            <div class="pv-pages" data-pv-pages></div>
+            <div class="pv-foot"><span>Package: <b data-pv-package>Business</b></span><span>Colour: <b data-pv-colour>Postbox red</b></span></div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>What happens next</h3>
+          <ol class="next-steps">
+            <li><div><b>Monty reads your brief</b>Usually the same day.</div></li>
+            <li><div><b>A quick intro call</b>Then a written quote with the price agreed up front.</div></li>
+            <li><div><b>Your site goes live</b>Most sites are live in under a week.</div></li>
+          </ol>
+        </div>
+
+        <div class="info-card">
+          <h3>Rather talk?</h3>
+          <div class="contact-lines">
+            <a href="tel:07484886782">{{i:phone}} 07484 886782</a>
+            <a href="mailto:montywebdesigns@outlook.com">{{i:mail}} montywebdesigns@outlook.com</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+{{footer}}
+<script src="js/main.js" defer></script>
+<script src="js/request.js" defer></script>
+</body>
+</html>
