@@ -23,7 +23,7 @@ This regenerates `index.html`, `portfolio.html` and `request.html` in the root. 
 
 ## Before launch: things to fill in
 
-- **Reviews:** the 3 testimonial cards on Home are marked PLACEHOLDER. Replace them with real reviews, used with the client's permission.
+- **Reviews:** the reviews section was removed to keep the homepage short. Add it back once there are real reviews (used with permission).
 - **Live site links:** in `src/portfolio.html`, set `href="https://..."` on each `.work-card-inner`. While it's left as `#`, the card opens a large screenshot instead.
 - **Astro Trims:** the location is unknown, so the card says "Barbershop". Add the town.
 - **30-second tour:** plays `video/promo.mp4` (portrait 9:16). Replace that file to change the video.

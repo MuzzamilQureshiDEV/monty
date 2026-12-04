@@ -126,7 +126,7 @@ FOOTER = f"""<footer class="site-footer grain">
     <div class="footer-grid">
       <div class="footer-brand">
         <img src="img/logo.jpg" alt="MontyWebDesigns. Modern websites. Local service." width="72" height="72" loading="lazy">
-        <p>Modern websites. Local service. Clear, fast websites for UK businesses, built in Birmingham.</p>
+        <p>Clear, fast websites for UK businesses.</p>
         <div class="socials">
           <a href="https://wa.me/447484886782" aria-label="Message Monty on WhatsApp" rel="noopener" target="_blank">{icon("chat")}</a>
           <a href="mailto:montywebdesigns@outlook.com" aria-label="Email Monty">{icon("mail")}</a>
@@ -144,18 +144,15 @@ FOOTER = f"""<footer class="site-footer grain">
         </ul>
       </div>
       <div>
-        <h4>Let's talk about your website</h4>
+        <h4>Contact</h4>
         <ul class="footer-links">
           <li><a href="mailto:montywebdesigns@outlook.com">{icon("mail", 18)} montywebdesigns@outlook.com</a></li>
           <li><a href="tel:07484886782">{icon("phone", 18)} 07484 886782</a></li>
-          <li><a href="request.html">{icon("pin", 18)} Birmingham, UK</a></li>
         </ul>
       </div>
     </div>
-    <div class="footer-giant" aria-hidden="true">Monty.</div>
     <div class="footer-bottom">
       <span>&copy; 2026 Monty Web Designs &middot; Birmingham</span>
-      <span>Websites that bring local customers through the door.</span>
     </div>
   </div>
 </footer>"""

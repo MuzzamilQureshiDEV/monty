@@ -117,7 +117,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
 }
 .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(38,95,219,.18); }
-.section-head { display: grid; gap: 18px; margin-bottom: 48px; max-width: 760px; }
+.section-head { display: grid; gap: 14px; margin-bottom: 40px; max-width: 760px; }
 .section-head--split { max-width: none; }
 @media (min-width: 900px) {
   .section-head--split { grid-template-columns: 1.3fr 1fr; align-items: end; gap: 48px; }
@@ -447,6 +447,16 @@ body.menu-open { overflow: hidden; }
 @keyframes ping { from { transform: scale(1); opacity: .8; } to { transform: scale(1.8); opacity: 0; } }
 .video-tag { position: absolute; left: 14px; bottom: 14px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(14,14,16,.7); color: #fff; font-size: 13px; font-weight: 600; transition: opacity var(--dur); }
 .video-frame.is-playing .video-tag { opacity: 0; }
+
+/* ---------- services grid ---------- */
+.svc-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .svc-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+.svc-grid .card { padding: 22px; }
+.svc-grid .card-icon { width: 44px; height: 44px; margin-bottom: 16px; }
+.svc-grid h3 { font-size: 19px; margin-bottom: 4px; }
+.svc-grid p { font-size: 15px; }
+@media (max-width: 480px) { .svc-grid .card { padding: 18px; } .svc-grid h3 { font-size: 17px; } }
+.head-link { justify-self: start; }
 
 /* ---------- bento services ---------- */
 .bento { display: grid; gap: 14px; }
