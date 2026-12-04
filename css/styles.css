@@ -274,7 +274,7 @@ body.menu-open { overflow: hidden; }
   .hero { padding: calc(var(--header-h) + 72px) 0 104px; min-height: min(100svh, 920px); display: flex; align-items: center; }
   .hero-grid { grid-template-columns: 1.08fr .92fr; gap: 40px; }
 }
-.hero h1 { margin: 20px 0 24px; }
+.hero h1 { margin: 0 0 24px; font-size: clamp(36px, 5.4vw, 66px); max-width: 14ch; }
 .hero h1 .word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
 .hero h1 .word > span { display: inline-block; transform: translateY(105%); animation: word-up 900ms var(--ease-out) forwards; animation-delay: calc(var(--i) * 70ms + 150ms); }
 @keyframes word-up { to { transform: none; } }

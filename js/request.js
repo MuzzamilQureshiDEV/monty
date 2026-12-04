@@ -108,7 +108,7 @@
     }
     const filled = tracked.filter((k) => { const vals = fd.getAll(k); return vals.length && vals.some((v) => String(v).trim()); }).length;
     const pct = Math.round((filled / tracked.length) * 100);
-    pv.ring.style.background = `conic-gradient(var(--red) ${pct}%, rgba(247,245,242,.1) 0)`;
+    pv.ring.style.background = `conic-gradient(var(--accent) ${pct}%, rgba(247,245,242,.1) 0)`;
     pv.pct.textContent = `${pct}%`;
     pv.ring.setAttribute('aria-label', `${pct}% complete`);
   };
@@ -166,7 +166,7 @@
     success.focus({ preventScroll: true });
     const top = success.getBoundingClientRect().top + window.scrollY - 120;
     window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
-    pv.ring.style.background = 'conic-gradient(var(--red) 100%, transparent 0)'; pv.pct.textContent = '100%';
+    pv.ring.style.background = 'conic-gradient(var(--accent) 100%, transparent 0)'; pv.pct.textContent = '100%';
     confetti();
   });
 
