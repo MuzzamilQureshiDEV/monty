@@ -54,7 +54,7 @@
 
   /* ---------- live preview ---------- */
   let colourName = 'Monty blue';
-  let colourHex = '#265FDB';
+  let colourHex = '#3B82F6';
   const render = () => {
     const fd = new FormData(form);
     const biz = (fd.get('business') || '').trim();
