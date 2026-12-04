@@ -27,6 +27,8 @@
   const advance = (acc) => {
     const i = accs.indexOf(acc);
     setTimeout(() => {
+      // the visitor already opened another row themselves: leave it alone
+      if (accs.some((a) => a !== acc && a.classList.contains('is-open'))) return;
       setOpen(acc, false);
       const next = accs[i + 1];
       if (next && !next.classList.contains('is-set')) setOpen(next, true);
@@ -176,4 +178,56 @@
     catch (_) { label.textContent = 'Copy failed'; }
     setTimeout(() => { label.textContent = 'Copy brief'; }, 2200);
   });
+})();
+
+/* ---------- phones/tablets: pinned preview, auto-scroll to the active row ---------- */
+(() => {
+  const wrap = document.querySelector('.brief-preview-wrap');
+  const section = document.getElementById('brief');
+  if (!wrap || !section) return;
+  const mq = window.matchMedia('(max-width: 999px)');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+
+  // keep a CSS variable with "header + pinned preview" height so rows land just below it
+  const measure = () => {
+    if (!mq.matches) { root.style.removeProperty('--brief-offset'); return; }
+    root.style.setProperty('--brief-offset', `${64 + wrap.offsetHeight}px`);
+  };
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(wrap);
+  window.addEventListener('resize', measure);
+  measure();
+
+  // only while the brief is on screen: hide the bottom CTA bar and pad scrolling
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => root.classList.toggle('in-brief', e.isIntersecting && mq.matches), { threshold: 0.05 }).observe(section);
+  }
+
+  // Full view / compact toggle
+  const toggle = wrap.querySelector('[data-bp-toggle]');
+  toggle.addEventListener('click', () => {
+    const open = !wrap.classList.contains('is-expanded');
+    wrap.classList.toggle('is-expanded', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'Compact' : 'Full view';
+  });
+
+  // when a row opens, bring it just under the pinned preview
+  const form = document.getElementById('brief-form');
+  const bring = (acc) => {
+    if (!mq.matches) return;
+    const r = acc.getBoundingClientRect();
+    const offset = 64 + wrap.offsetHeight + 12;
+    if (r.top < offset || r.top > window.innerHeight * 0.55) {
+      window.scrollTo({ top: window.scrollY + r.top - offset, behavior: reduce ? 'auto' : 'smooth' });
+    }
+  };
+  new MutationObserver((muts) => {
+    muts.forEach((m) => {
+      const acc = m.target;
+      if (m.attributeName === 'class' && acc.classList.contains('is-open') && !(m.oldValue || '').includes('is-open')) {
+        setTimeout(() => bring(acc), reduce ? 0 : 60);
+      }
+    });
+  }).observe(form, { subtree: true, attributes: true, attributeFilter: ['class'], attributeOldValue: true });
 })();
