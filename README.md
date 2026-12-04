@@ -29,6 +29,10 @@ This regenerates `index.html`, `portfolio.html` and `request.html` in the root. 
 - **30-second tour:** plays `video/promo.mp4` (portrait 9:16). Replace that file to change the video.
 - **Socials:** the footer links WhatsApp, email and phone. Add Instagram or Facebook if Monty has them.
 
+## Brief builder (bottom of Home)
+
+"Describe your website": rows that open one at a time, colour swatches plus a custom colour picker, light/dark mode, lettering, pages, extras and package. A live preview updates as visitors choose, with a % complete bar. "Send to Monty" opens their email app with the brief; "Copy brief" copies it. Logic is in `js/brief.js`.
+
 ## The form
 
 - **On Netlify:** submissions go to Netlify Forms (`data-netlify="true"`). Turn on email notifications in Netlify → Forms.

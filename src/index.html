@@ -228,12 +228,154 @@
     </div>
   </section>
 
-  <!-- 9. CTA -->
-  <section class="section" aria-labelledby="cta-title">
+  <!-- 9. BRIEF BUILDER -->
+  <section class="section brief-section" id="brief" aria-labelledby="brief-title">
     <div class="container">
-      <div class="cta-band" data-reveal="scale">
-        <h2 id="cta-title" class="h-lg">Ready for a website that actually brings customers in?</h2>
-        <a class="btn btn--dark btn--magnetic" href="request.html">Request a website {{arrow}}</a>
+      <div class="section-head">
+        <span class="eyebrow" data-reveal>Build your brief</span>
+        <h2 id="brief-title" class="h-lg" data-reveal style="--d:80ms">Describe your <span class="text-accent">website</span></h2>
+        <p class="lead" data-reveal style="--d:160ms">Pick your style, watch it come to life, then send it to Monty.</p>
+      </div>
+      <div class="brief">
+        <form class="brief-form" id="brief-form" novalidate>
+          <div class="brief-fields">
+            <div class="field"><label for="b-name">Your name</label><input class="input" id="b-name" name="name" autocomplete="name" placeholder="e.g. Sam Smith"></div>
+            <div class="field"><label for="b-phone">Best phone number <span class="hint">(optional)</span></label><input class="input" id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 07123 456789"></div>
+            <div class="field field--full"><label for="b-biz">Website or business name</label><input class="input" id="b-biz" name="business" autocomplete="organization" placeholder="e.g. Smith &amp; Sons Plumbing"></div>
+          </div>
+          <div class="acc-list">
+          <div class="acc" data-acc="type">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-type" id="acc-type-btn">
+              <span class="acc-title">What kind of business is it?</span>
+              <span class="acc-value" data-value="type">Not chosen</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-type" role="region" aria-labelledby="acc-type-btn">
+              <div class="acc-inner">
+                <div class="pill-row"><label class="pill"><input type="radio" name="type" value="Barber"><span>Barber</span></label><label class="pill"><input type="radio" name="type" value="Hair &amp; beauty"><span>Hair &amp; beauty</span></label><label class="pill"><input type="radio" name="type" value="Café or restaurant"><span>Café or restaurant</span></label><label class="pill"><input type="radio" name="type" value="Takeaway"><span>Takeaway</span></label><label class="pill"><input type="radio" name="type" value="Plumber"><span>Plumber</span></label><label class="pill"><input type="radio" name="type" value="Electrician"><span>Electrician</span></label><label class="pill"><input type="radio" name="type" value="Builder or trades"><span>Builder or trades</span></label><label class="pill"><input type="radio" name="type" value="Garage"><span>Garage</span></label><label class="pill"><input type="radio" name="type" value="Shop"><span>Shop</span></label><label class="pill"><input type="radio" name="type" value="Other"><span>Other</span></label></div>
+              </div>
+            </div>
+          </div>
+          <div class="acc" data-acc="goal">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-goal" id="acc-goal-btn">
+              <span class="acc-title">What should the website do most?</span>
+              <span class="acc-value" data-value="goal">Not chosen</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-goal" role="region" aria-labelledby="acc-goal-btn">
+              <div class="acc-inner">
+                <div class="pill-row"><label class="pill"><input type="radio" name="goal" value="Get phone calls" data-cta="Call now"><span>Get phone calls</span></label><label class="pill"><input type="radio" name="goal" value="Get bookings" data-cta="Book now"><span>Get bookings</span></label><label class="pill"><input type="radio" name="goal" value="Show prices" data-cta="See prices"><span>Show prices</span></label><label class="pill"><input type="radio" name="goal" value="Show my work" data-cta="See our work"><span>Show my work</span></label><label class="pill"><input type="radio" name="goal" value="Get quote requests" data-cta="Get a quote"><span>Get quote requests</span></label><label class="pill"><input type="radio" name="goal" value="Sell online" data-cta="Shop now"><span>Sell online</span></label></div>
+              </div>
+            </div>
+          </div>
+          <div class="acc is-open" data-acc="colour">
+            <button class="acc-head" type="button" aria-expanded="true" aria-controls="acc-colour" id="acc-colour-btn">
+              <span class="acc-title">Main colour</span>
+              <span class="acc-value" data-value="colour">Monty blue</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-colour" role="region" aria-labelledby="acc-colour-btn">
+              <div class="acc-inner">
+                <div class="swatch-grid"><label class="sw sw--custom" title="Pick any colour"><input type="color" name="custom_colour" value="#265FDB" aria-label="Pick any colour"><span></span></label><label class="sw" title="Postbox red"><input type="radio" name="colour" value="Postbox red" data-hex="#C8321B"><span style="--c:#C8321B"></span><b class="sr-only">Postbox red</b></label><label class="sw" title="Coral"><input type="radio" name="colour" value="Coral" data-hex="#E25A3F"><span style="--c:#E25A3F"></span><b class="sr-only">Coral</b></label><label class="sw" title="Orange"><input type="radio" name="colour" value="Orange" data-hex="#DD5A10"><span style="--c:#DD5A10"></span><b class="sr-only">Orange</b></label><label class="sw" title="Copper"><input type="radio" name="colour" value="Copper" data-hex="#B5520E"><span style="--c:#B5520E"></span><b class="sr-only">Copper</b></label><label class="sw" title="Mustard"><input type="radio" name="colour" value="Mustard" data-hex="#E0A800"><span style="--c:#E0A800"></span><b class="sr-only">Mustard</b></label><label class="sw" title="Lime"><input type="radio" name="colour" value="Lime" data-hex="#7AA21C"><span style="--c:#7AA21C"></span><b class="sr-only">Lime</b></label><label class="sw" title="Emerald"><input type="radio" name="colour" value="Emerald" data-hex="#0D7A5C"><span style="--c:#0D7A5C"></span><b class="sr-only">Emerald</b></label><label class="sw" title="Forest"><input type="radio" name="colour" value="Forest" data-hex="#1F5A3C"><span style="--c:#1F5A3C"></span><b class="sr-only">Forest</b></label><label class="sw" title="Teal"><input type="radio" name="colour" value="Teal" data-hex="#127A94"><span style="--c:#127A94"></span><b class="sr-only">Teal</b></label><label class="sw" title="Sky"><input type="radio" name="colour" value="Sky" data-hex="#1E90D6"><span style="--c:#1E90D6"></span><b class="sr-only">Sky</b></label><label class="sw" title="Monty blue"><input type="radio" name="colour" value="Monty blue" data-hex="#265FDB" checked><span style="--c:#265FDB"></span><b class="sr-only">Monty blue</b></label><label class="sw" title="Navy"><input type="radio" name="colour" value="Navy" data-hex="#1C2B5A"><span style="--c:#1C2B5A"></span><b class="sr-only">Navy</b></label><label class="sw" title="Indigo"><input type="radio" name="colour" value="Indigo" data-hex="#4A3BCB"><span style="--c:#4A3BCB"></span><b class="sr-only">Indigo</b></label><label class="sw" title="Purple"><input type="radio" name="colour" value="Purple" data-hex="#7B2E91"><span style="--c:#7B2E91"></span><b class="sr-only">Purple</b></label><label class="sw" title="Pink"><input type="radio" name="colour" value="Pink" data-hex="#D63475"><span style="--c:#D63475"></span><b class="sr-only">Pink</b></label><label class="sw" title="Wine"><input type="radio" name="colour" value="Wine" data-hex="#7A1E3A"><span style="--c:#7A1E3A"></span><b class="sr-only">Wine</b></label><label class="sw" title="Slate"><input type="radio" name="colour" value="Slate" data-hex="#2A3344"><span style="--c:#2A3344"></span><b class="sr-only">Slate</b></label><label class="sw" title="Black"><input type="radio" name="colour" value="Black" data-hex="#141414"><span style="--c:#141414"></span><b class="sr-only">Black</b></label></div>
+              </div>
+            </div>
+          </div>
+          <div class="acc" data-acc="mode">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-mode" id="acc-mode-btn">
+              <span class="acc-title">Light or dark?</span>
+              <span class="acc-value" data-value="mode">Light</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-mode" role="region" aria-labelledby="acc-mode-btn">
+              <div class="acc-inner">
+                <div class="seg" role="radiogroup" aria-label="Light or dark">
+                  <label><input type="radio" name="mode" value="Light" checked><span>{{i:zap:16}} Light</span></label>
+                  <label><input type="radio" name="mode" value="Dark"><span>{{i:star:16}} Dark</span></label>
+                  <i class="seg-thumb" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="acc" data-acc="lettering">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-lettering" id="acc-lettering-btn">
+              <span class="acc-title">Lettering</span>
+              <span class="acc-value" data-value="lettering">Modern sans</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-lettering" role="region" aria-labelledby="acc-lettering-btn">
+              <div class="acc-inner">
+                <div class="letter-grid"><label class="letter letter--sans"><input type="radio" name="lettering" value="Modern sans" checked data-font="sans"><span><b>Aa</b>Modern sans</span></label><label class="letter letter--serif"><input type="radio" name="lettering" value="Classic serif" data-font="serif"><span><b>Aa</b>Classic serif</span></label><label class="letter letter--bold"><input type="radio" name="lettering" value="Bold & loud" data-font="bold"><span><b>Aa</b>Bold & loud</span></label><label class="letter letter--friendly"><input type="radio" name="lettering" value="Friendly" data-font="friendly"><span><b>Aa</b>Friendly</span></label></div>
+              </div>
+            </div>
+          </div>
+          <div class="acc" data-acc="pages">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-pages" id="acc-pages-btn">
+              <span class="acc-title">Pages you need</span>
+              <span class="acc-value" data-value="pages">None yet</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-pages" role="region" aria-labelledby="acc-pages-btn">
+              <div class="acc-inner">
+                <div class="pill-row"><label class="pill"><input type="checkbox" name="pages" value="Home"><span>{{i:check:14}}Home</span></label><label class="pill"><input type="checkbox" name="pages" value="About"><span>{{i:check:14}}About</span></label><label class="pill"><input type="checkbox" name="pages" value="Services"><span>{{i:check:14}}Services</span></label><label class="pill"><input type="checkbox" name="pages" value="Prices"><span>{{i:check:14}}Prices</span></label><label class="pill"><input type="checkbox" name="pages" value="Gallery"><span>{{i:check:14}}Gallery</span></label><label class="pill"><input type="checkbox" name="pages" value="Reviews"><span>{{i:check:14}}Reviews</span></label><label class="pill"><input type="checkbox" name="pages" value="Contact"><span>{{i:check:14}}Contact</span></label><label class="pill"><input type="checkbox" name="pages" value="Booking"><span>{{i:check:14}}Booking</span></label><label class="pill"><input type="checkbox" name="pages" value="Shop"><span>{{i:check:14}}Shop</span></label></div>
+              </div>
+            </div>
+          </div>
+          <div class="acc" data-acc="extras">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-extras" id="acc-extras-btn">
+              <span class="acc-title">Extras</span>
+              <span class="acc-value" data-value="extras">None yet</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-extras" role="region" aria-labelledby="acc-extras-btn">
+              <div class="acc-inner">
+                <div class="pill-row"><label class="pill"><input type="checkbox" name="extras" value="Online booking"><span>{{i:check:14}}Online booking</span></label><label class="pill"><input type="checkbox" name="extras" value="Online shop"><span>{{i:check:14}}Online shop</span></label><label class="pill"><input type="checkbox" name="extras" value="Enquiry form"><span>{{i:check:14}}Enquiry form</span></label><label class="pill"><input type="checkbox" name="extras" value="Google Business setup"><span>{{i:check:14}}Google Business setup</span></label><label class="pill"><input type="checkbox" name="extras" value="Logo design"><span>{{i:check:14}}Logo design</span></label><label class="pill"><input type="checkbox" name="extras" value="Help with photos"><span>{{i:check:14}}Help with photos</span></label><label class="pill"><input type="checkbox" name="extras" value="Hosting &amp; care"><span>{{i:check:14}}Hosting &amp; care</span></label></div>
+              </div>
+            </div>
+          </div>
+          <div class="acc" data-acc="package">
+            <button class="acc-head" type="button" aria-expanded="false" aria-controls="acc-package" id="acc-package-btn">
+              <span class="acc-title">Which package interests you?</span>
+              <span class="acc-value" data-value="package">Not chosen</span>
+              <span class="acc-chev" aria-hidden="true">{{i:right:18}}</span>
+            </button>
+            <div class="acc-body" id="acc-package" role="region" aria-labelledby="acc-package-btn">
+              <div class="acc-inner">
+                <div class="pkg-grid"><label class="pkg"><input type="radio" name="package" value="Starter"><span><b>Starter</b><em>£200</em><small>+ £50/yr</small></span></label><label class="pkg"><input type="radio" name="package" value="Business"><span><b>Business</b><em>£300</em><small>+ £100/yr</small></span></label><label class="pkg"><input type="radio" name="package" value="Custom"><span><b>Custom</b><em>Quote</em><small>After a call</small></span></label></div>
+              </div>
+            </div>
+          </div>
+          </div>
+          <div class="field"><label for="b-notes">Notes <span class="hint">(optional)</span></label><textarea class="input" id="b-notes" name="notes" rows="3" placeholder="A deadline, pages you need, sites you like"></textarea></div>
+          <div class="brief-actions">
+            <button class="btn btn--primary btn--magnetic" type="submit">Send to Monty {{arrow}}</button>
+            <button class="btn btn--ghost" type="button" data-brief-copy>{{i:copy:18}} <span>Copy brief</span></button>
+          </div>
+          <p class="brief-note">Opens your email app, addressed to <a href="mailto:montywebdesigns@outlook.com">montywebdesigns@outlook.com</a>. If nothing opens, use Copy brief.</p>
+          <p class="sr-only" aria-live="polite" data-brief-status></p>
+        </form>
+
+        <aside class="brief-preview-wrap" aria-label="Live preview of your website">
+          <div class="brief-progress">
+            <div class="brief-progress-top"><span>Live preview</span><strong><span data-brief-pct>0</span>% complete</strong></div>
+            <div class="brief-bar"><i data-brief-bar></i></div>
+          </div>
+          <div class="bp" data-bp style="--bp:#265FDB" aria-hidden="true">
+            <div class="bp-chrome"><i></i><i></i><i></i><b data-bp-url>yourbusiness.co.uk</b></div>
+            <div class="bp-nav"><span class="bp-logo"><i></i><b data-bp-name-small>Your business name</b></span><span class="bp-links" data-bp-links><em></em><em></em><em></em></span></div>
+            <div class="bp-hero">
+              <small data-bp-type>Your business type</small>
+              <strong data-bp-name>Your business name</strong>
+              <span class="bp-btn" data-bp-cta>Get in touch</span>
+              <div class="bp-badges" data-bp-badges></div>
+            </div>
+            <div class="bp-cards">
+              <div><i></i><b>Opening hours</b><em></em></div>
+              <div><i></i><b>Find us</b><em></em></div>
+              <div><i></i><b>Reviews</b><em></em></div>
+            </div>
+            <div class="bp-foot"><span data-bp-package>Package: not chosen</span><span data-bp-font>Modern sans</span></div>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
@@ -241,5 +383,6 @@
 
 {{footer}}
 <script src="js/main.js" defer></script>
+<script src="js/brief.js" defer></script>
 </body>
 </html>
