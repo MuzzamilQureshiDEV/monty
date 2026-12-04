@@ -108,7 +108,7 @@
     }
     const filled = tracked.filter((k) => { const vals = fd.getAll(k); return vals.length && vals.some((v) => String(v).trim()); }).length;
     const pct = Math.round((filled / tracked.length) * 100);
-    pv.ring.style.background = `conic-gradient(var(--accent) ${pct}%, rgba(247,245,242,.1) 0)`;
+    pv.ring.style.background = `conic-gradient(var(--accent) ${pct}%, var(--stone) 0)`;
     pv.pct.textContent = `${pct}%`;
     pv.ring.setAttribute('aria-label', `${pct}% complete`);
   };
